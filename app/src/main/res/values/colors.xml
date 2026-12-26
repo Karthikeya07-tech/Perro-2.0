@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sirena_black">#FF161616</color>
+    <color name="sirena_red">#FFE31C24</color>
+    <color name="sirena_maroon">#FF9E1B32</color>
+    <color name="sirena_white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
